@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Toolbox App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <section>
+    <h2>📸 Webcam Capture</h2>
+    <video id="video" autoplay></video>
+    <canvas id="snapshot" width="640" height="480"></canvas><br>
+    <button id="capture">Capture</button>
+    <button id="downloadImage" disabled>Download Image</button>
+  </section>
+
+  <section>
+    <h2>🎤 Voice Recorder</h2>
+    <audio id="audioPlayer" controls></audio><br>
+    <button id="startAudio">Start</button>
+    <button id="stopAudio" disabled>Stop</button>
+    <button id="downloadAudio" disabled>Download Audio</button>
+  </section>
+
+  <section>
+    <h2>🎥 Screen Recorder</h2>
+    <video id="screenPreview" autoplay muted></video><br>
+    <button id="startScreen">Start Screen</button>
+    <button id="stopScreen" disabled>Stop Screen</button>
+    <button id="downloadScreen" disabled>Download Video</button>
+  </section>
+
+  <script src="index.js"></script>
+</body>
+</html>
